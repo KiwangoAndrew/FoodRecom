@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Suggested Meal</h2>
+{% if meal %}
+  <p>Based on your pantry, you could make: <strong>{{ meal }}</strong></p>
+{% else %}
+  <p>No suitable meals found with your current pantry.</p>
+{% endif %}
+{% endblock %}
